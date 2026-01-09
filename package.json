@@ -1,0 +1,51 @@
+{
+  "name": "@snjax/etherscan-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Etherscan API v2 - provides blockchain data tools for AI models",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "etherscan-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "etherscan",
+    "ethereum",
+    "blockchain",
+    "api",
+    "ai",
+    "model-context-protocol"
+  ],
+  "author": "Igor Gulamov",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/snjax/etherscan-mcp"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "dotenv": "^17.2.3",
+    "typescript": "^5.4.0",
+    "vitest": "^4.0.16"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}
